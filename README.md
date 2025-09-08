@@ -14,11 +14,11 @@ This project involves the construction of a practical cybersecurity toolkit desi
 ### Problem Statement  
 Small audit firms often have limited capacity to deal with the security challenges they face. To non-technical persons, it may be overwhelming to understand their own organization's attack surface, vulnerabilities, and risks. The Client Data Protection Toolkit was built to address these challenges by providing two guides to assist smaller IT teams with efficiently handling client data
 
-### Developed Toolkit
+### Developed Guides
 - Secure Remote Data Handling, Transmission & Incident Response Guide
 - Anti-Phishing & Credential Protection Guide 
 
-### componenets of guides
+### Guide Components
 - Secure Remote Data Handling, Transmission & Incident Response Guide
     - Pre-Configuration Checklist (MFA, endpoint protection, backups)
     - Secure Data Collection, Storage, Transmission & Disposal tables
